@@ -1,0 +1,15 @@
+
+*.log
+
+.npm/
+
+.cache/
+
+.config/
+
+.local/
+
+.ssh/
+
+.aws/
+
