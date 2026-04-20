@@ -1,0 +1,8 @@
+{
+  "buildCommand": "next build",
+  "outputDirectory": ".next",
+  "devCommand": "next dev",
+  "env": {
+    "NEXT_PUBLIC_API_URL": "@btc_api_url"
+  }
+}

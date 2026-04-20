@@ -13,3 +13,15 @@
 
 .aws/
 
+node_modules/
+
+.next/
+
+*.node
+
+web-app/.env.local
+
+web-app/.env
+
+package-lock.json
+
